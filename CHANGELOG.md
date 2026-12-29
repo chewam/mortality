@@ -1,3 +1,10 @@
+## [2.1.1-alpha.1](https://github.com/chewam/mortality/compare/v2.1.0...v2.1.1-alpha.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** update next, sharp and sentry to fix known vulnerabilities ([#337](https://github.com/chewam/mortality/issues/337)) ([0b7a414](https://github.com/chewam/mortality/commit/0b7a4140e7600975a537078ac4dc1508de12a64f)), closes [#336](https://github.com/chewam/mortality/issues/336)
+
 # [2.1.0](https://github.com/chewam/mortality/compare/v2.0.6...v2.1.0) (2026-05-10)
 
 
