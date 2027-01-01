@@ -4,6 +4,9 @@ test.describe("Year view — visual regression", () => {
   test("renders default state with sample data on /playground", async ({
     page,
   }) => {
+    // Tall enough to hold the whole view: stitched captures sometimes come out
+    // blank above and below the viewport.
+    await page.setViewportSize({ width: 1280, height: 2000 })
     await page.goto("/playground")
     await page.waitForLoadState("networkidle")
     await page.evaluate(() => document.fonts.ready)
