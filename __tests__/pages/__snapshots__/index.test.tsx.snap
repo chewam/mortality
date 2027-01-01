@@ -28,13 +28,6 @@ exports[`Page snapshot: index 1`] = `
             </div>
           </div>
           <div
-            class="font-mono text-text-faint uppercase"
-            data-partial="true"
-            style="font-size: 9px; letter-spacing: 0.08em; margin-top: 2px;"
-          >
-            année partielle
-          </div>
-          <div
             style="margin-top: auto; padding-top: 12px; display: flex; flex-direction: column; gap: 6px;"
           >
             <div>
